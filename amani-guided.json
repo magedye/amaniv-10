@@ -1,0 +1,5477 @@
+{
+  "learning_paths": [
+    {
+      "id": "DUP-01",
+      "goal": "data-backup",
+      "steps": [
+        {
+          "id": "DAT-05",
+          "title": "Back up important data",
+          "domain": "data",
+          "platform_environment": "desktop",
+          "control_type": "responsive",
+          "control_level": "technical",
+          "priority": "critical",
+          "effort": "medium",
+          "complexity": "medium",
+          "risk_score": 48,
+          "user_status": "not_assessed",
+          "quick_win": false,
+          "tags": [
+            "data",
+            "desktop",
+            "backup",
+            "data-loss",
+            "ransomware",
+            "data-backup"
+          ],
+          "threats": [
+            "Data Loss",
+            "Ransomware",
+            "Financial Fraud"
+          ],
+          "audit_steps": [
+            "Check backups exist."
+          ],
+          "fix_steps": [
+            "Set automated backups."
+          ],
+          "family": "data-backup",
+          "parent": null,
+          "duplicate_candidate": true,
+          "duplicate_group": "DUP-01",
+          "is_grouped": true
+        },
+        {
+          "id": "DEV-15",
+          "title": "Backup important data",
+          "domain": "devices",
+          "platform_environment": "desktop",
+          "control_type": "responsive",
+          "control_level": "technical",
+          "priority": "critical",
+          "effort": "medium",
+          "complexity": "medium",
+          "risk_score": 48,
+          "user_status": "not_assessed",
+          "quick_win": false,
+          "tags": [
+            "device",
+            "desktop",
+            "backup",
+            "data",
+            "data-loss",
+            "ransomware"
+          ],
+          "threats": [
+            "Data Loss",
+            "Ransomware",
+            "Financial Fraud"
+          ],
+          "audit_steps": [
+            "Check backup existence and integrity."
+          ],
+          "fix_steps": [
+            "Set up automated encrypted backups."
+          ],
+          "family": "data-backup",
+          "parent": "DAT-05",
+          "duplicate_candidate": true,
+          "duplicate_group": "DUP-01",
+          "is_grouped": true
+        }
+      ]
+    },
+    {
+      "id": "DUP-02",
+      "goal": "software-installation",
+      "steps": [
+        {
+          "id": "DEV-13",
+          "title": "Avoid third-party keyboards",
+          "domain": "devices",
+          "platform_environment": "mobile",
+          "control_type": "preventive",
+          "control_level": "technical",
+          "priority": "high",
+          "effort": "low",
+          "complexity": "low",
+          "risk_score": 36,
+          "user_status": "not_assessed",
+          "quick_win": false,
+          "tags": [
+            "device",
+            "mobile",
+            "credentials",
+            "access",
+            "data-exposure",
+            "software-installation"
+          ],
+          "threats": [
+            "Unauthorized Access",
+            "Data Exposure",
+            "Misconfiguration"
+          ],
+          "audit_steps": [
+            "Review installed keyboards."
+          ],
+          "fix_steps": [
+            "Use default trusted keyboard."
+          ],
+          "family": "software-installation",
+          "parent": null,
+          "duplicate_candidate": true,
+          "duplicate_group": "DUP-02",
+          "is_grouped": true
+        },
+        {
+          "id": "MOB-20",
+          "title": "Avoid third-party keyboards",
+          "domain": "devices",
+          "platform_environment": "mobile",
+          "control_type": "preventive",
+          "control_level": "technical",
+          "priority": "high",
+          "effort": "low",
+          "complexity": "low",
+          "risk_score": 36,
+          "user_status": "not_assessed",
+          "quick_win": false,
+          "tags": [
+            "mobile",
+            "credentials",
+            "access",
+            "data-exposure",
+            "software-installation",
+            "high"
+          ],
+          "threats": [
+            "Unauthorized Access",
+            "Data Exposure",
+            "Misconfiguration"
+          ],
+          "audit_steps": [
+            "Check installed keyboards."
+          ],
+          "fix_steps": [
+            "Remove untrusted keyboards."
+          ],
+          "family": "software-installation",
+          "parent": null,
+          "duplicate_candidate": true,
+          "duplicate_group": "DUP-02",
+          "is_grouped": true
+        }
+      ]
+    },
+    {
+      "id": "DUP-03",
+      "goal": "browser-security",
+      "steps": [
+        {
+          "id": "APP-07",
+          "title": "Block third-party cookies",
+          "domain": "apps",
+          "platform_environment": "desktop",
+          "control_type": "preventive",
+          "control_level": "technical",
+          "priority": "high",
+          "effort": "low",
+          "complexity": "low",
+          "risk_score": 36,
+          "user_status": "not_assessed",
+          "quick_win": false,
+          "tags": [
+            "web",
+            "desktop",
+            "privacy",
+            "tracking",
+            "malvertising",
+            "browser-security"
+          ],
+          "threats": [
+            "Tracking",
+            "Malvertising",
+            "Session Hijacking"
+          ],
+          "audit_steps": [
+            "Check cookie settings."
+          ],
+          "fix_steps": [
+            "Disable third-party cookies."
+          ],
+          "family": "browser-security",
+          "parent": null,
+          "duplicate_candidate": true,
+          "duplicate_group": "DUP-03",
+          "is_grouped": true
+        },
+        {
+          "id": "MBR-01",
+          "title": "Block third-party cookies",
+          "domain": "apps",
+          "platform_environment": "mobile",
+          "control_type": "preventive",
+          "control_level": "technical",
+          "priority": "high",
+          "effort": "low",
+          "complexity": "low",
+          "risk_score": 36,
+          "user_status": "not_assessed",
+          "quick_win": false,
+          "tags": [
+            "mobile-browser",
+            "mobile",
+            "privacy",
+            "tracking",
+            "malvertising",
+            "browser-security"
+          ],
+          "threats": [
+            "Tracking",
+            "Malvertising",
+            "Session Hijacking"
+          ],
+          "audit_steps": [
+            "Check cookie settings."
+          ],
+          "fix_steps": [
+            "Disable third-party cookies."
+          ],
+          "family": "browser-security",
+          "parent": "APP-07",
+          "duplicate_candidate": true,
+          "duplicate_group": "DUP-03",
+          "is_grouped": true
+        }
+      ]
+    },
+    {
+      "id": "DUP-04",
+      "goal": "permission-management",
+      "steps": [
+        {
+          "id": "DEV-04",
+          "title": "Restrict app permissions",
+          "domain": "devices",
+          "platform_environment": "mobile",
+          "control_type": "preventive",
+          "control_level": "technical",
+          "priority": "critical",
+          "effort": "low",
+          "complexity": "medium",
+          "risk_score": 48,
+          "user_status": "not_assessed",
+          "quick_win": true,
+          "tags": [
+            "device",
+            "mobile",
+            "data",
+            "privacy",
+            "tracking",
+            "permission-management"
+          ],
+          "threats": [
+            "Privacy Leakage",
+            "Tracking",
+            "Surveillance"
+          ],
+          "audit_steps": [
+            "Audit app permissions regularly."
+          ],
+          "fix_steps": [
+            "Revoke unnecessary permissions."
+          ],
+          "family": "permission-management",
+          "parent": null,
+          "duplicate_candidate": true,
+          "duplicate_group": "DUP-04",
+          "is_grouped": true
+        },
+        {
+          "id": "MOB-18",
+          "title": "Review app permissions",
+          "domain": "devices",
+          "platform_environment": "mobile",
+          "control_type": "detective",
+          "control_level": "strategic",
+          "priority": "high",
+          "effort": "low",
+          "complexity": "low",
+          "risk_score": 36,
+          "user_status": "not_assessed",
+          "quick_win": false,
+          "tags": [
+            "mobile",
+            "privacy",
+            "tracking",
+            "permission-management",
+            "high"
+          ],
+          "threats": [
+            "Privacy Leakage",
+            "Tracking",
+            "Surveillance"
+          ],
+          "audit_steps": [
+            "Audit permissions."
+          ],
+          "fix_steps": [
+            "Revoke unnecessary permissions."
+          ],
+          "family": "permission-management",
+          "parent": "DEV-04",
+          "duplicate_candidate": true,
+          "duplicate_group": "DUP-04",
+          "is_grouped": true
+        },
+        {
+          "id": "HUM-06",
+          "title": "Review app permissions",
+          "domain": "human",
+          "platform_environment": "mobile",
+          "control_type": "detective",
+          "control_level": "behavioral",
+          "priority": "medium",
+          "effort": "low",
+          "complexity": "low",
+          "risk_score": 12,
+          "user_status": "not_assessed",
+          "quick_win": false,
+          "tags": [
+            "awareness",
+            "mobile",
+            "data",
+            "social-engineering",
+            "phishing",
+            "permission-management"
+          ],
+          "threats": [
+            "Social Engineering",
+            "Phishing",
+            "Identity Theft"
+          ],
+          "audit_steps": [
+            "Audit permissions."
+          ],
+          "fix_steps": [
+            "Revoke unnecessary access."
+          ],
+          "family": "permission-management",
+          "parent": "DEV-04",
+          "duplicate_candidate": true,
+          "duplicate_group": "DUP-04",
+          "is_grouped": true
+        }
+      ]
+    },
+    {
+      "id": "DUP-05",
+      "goal": "multi-factor-authentication",
+      "steps": [
+        {
+          "id": "IAM-15",
+          "title": "Avoid SMS 2FA",
+          "domain": "identity",
+          "platform_environment": "cloud",
+          "control_type": "preventive",
+          "control_level": "technical",
+          "priority": "high",
+          "effort": "medium",
+          "complexity": "medium",
+          "risk_score": 36,
+          "user_status": "not_assessed",
+          "quick_win": false,
+          "tags": [
+            "identity",
+            "cloud",
+            "account",
+            "phishing",
+            "social-engineering",
+            "multi-factor-authentication"
+          ],
+          "threats": [
+            "Phishing",
+            "Social Engineering",
+            "Data Exposure"
+          ],
+          "audit_steps": [
+            "Check MFA method on critical accounts."
+          ],
+          "fix_steps": [
+            "Switch to authenticator app passkey or hardware key."
+          ],
+          "family": "multi-factor-authentication",
+          "parent": "IAM-05",
+          "duplicate_candidate": true,
+          "duplicate_group": "DUP-05",
+          "is_grouped": true
+        },
+        {
+          "id": "COM-10",
+          "title": "Avoid SMS for sensitive chats",
+          "domain": "communication",
+          "platform_environment": "mobile",
+          "control_type": "preventive",
+          "control_level": "technical",
+          "priority": "high",
+          "effort": "medium",
+          "complexity": "medium",
+          "risk_score": 27,
+          "user_status": "not_assessed",
+          "quick_win": false,
+          "tags": [
+            "communication",
+            "mobile",
+            "phishing",
+            "social-engineering",
+            "messaging-security",
+            "high"
+          ],
+          "threats": [
+            "Phishing",
+            "Social Engineering",
+            "Data Exposure"
+          ],
+          "audit_steps": [
+            "Review communication channels."
+          ],
+          "fix_steps": [
+            "Switch to encrypted messaging."
+          ],
+          "family": "messaging-security",
+          "parent": null,
+          "duplicate_candidate": true,
+          "duplicate_group": "DUP-05",
+          "is_grouped": true
+        },
+        {
+          "id": "DEV-11",
+          "title": "Avoid SMS for communication and 2FA",
+          "domain": "devices",
+          "platform_environment": "mobile",
+          "control_type": "preventive",
+          "control_level": "technical",
+          "priority": "high",
+          "effort": "medium",
+          "complexity": "medium",
+          "risk_score": 27,
+          "user_status": "not_assessed",
+          "quick_win": false,
+          "tags": [
+            "device",
+            "mobile",
+            "communication",
+            "phishing",
+            "social-engineering",
+            "multi-factor-authentication"
+          ],
+          "threats": [
+            "Phishing",
+            "Social Engineering",
+            "Data Exposure"
+          ],
+          "audit_steps": [
+            "Review communication methods."
+          ],
+          "fix_steps": [
+            "Use encrypted messaging apps."
+          ],
+          "family": "multi-factor-authentication",
+          "parent": "IAM-05",
+          "duplicate_candidate": true,
+          "duplicate_group": "DUP-05",
+          "is_grouped": true
+        }
+      ]
+    },
+    {
+      "id": "DUP-06",
+      "goal": "device-locking",
+      "steps": [
+        {
+          "id": "DEV-16",
+          "title": "Use screen lock",
+          "domain": "devices",
+          "platform_environment": "desktop",
+          "control_type": "preventive",
+          "control_level": "technical",
+          "priority": "critical",
+          "effort": "low",
+          "complexity": "low",
+          "risk_score": 48,
+          "user_status": "not_assessed",
+          "quick_win": true,
+          "tags": [
+            "device",
+            "desktop",
+            "physical",
+            "account",
+            "device-theft",
+            "access"
+          ],
+          "threats": [
+            "Device Theft",
+            "Unauthorized Access",
+            "Data Leakage"
+          ],
+          "audit_steps": [
+            "Check lock timeout settings."
+          ],
+          "fix_steps": [
+            "Enable auto-lock within short interval."
+          ],
+          "family": "device-locking",
+          "parent": null,
+          "duplicate_candidate": true,
+          "duplicate_group": "DUP-06",
+          "is_grouped": true
+        },
+        {
+          "id": "MOB-02",
+          "title": "Enable screen lock (PIN/password)",
+          "domain": "devices",
+          "platform_environment": "mobile",
+          "control_type": "preventive",
+          "control_level": "technical",
+          "priority": "critical",
+          "effort": "low",
+          "complexity": "low",
+          "risk_score": 48,
+          "user_status": "not_assessed",
+          "quick_win": true,
+          "tags": [
+            "mobile",
+            "authentication",
+            "physical",
+            "account",
+            "credentials"
+          ],
+          "threats": [
+            "Credential Theft",
+            "Account Takeover",
+            "Phishing"
+          ],
+          "audit_steps": [
+            "Check lock method is configured."
+          ],
+          "fix_steps": [
+            "Set strong PIN/password."
+          ],
+          "family": "authentication",
+          "parent": "DEV-16",
+          "duplicate_candidate": true,
+          "duplicate_group": "DUP-06",
+          "is_grouped": true
+        },
+        {
+          "id": "PHY-03",
+          "title": "Lock idle devices",
+          "domain": "physical",
+          "platform_environment": "physical",
+          "control_type": "preventive",
+          "control_level": "technical",
+          "priority": "critical",
+          "effort": "low",
+          "complexity": "low",
+          "risk_score": 48,
+          "user_status": "not_assessed",
+          "quick_win": true,
+          "tags": [
+            "physical",
+            "account",
+            "device-theft",
+            "access",
+            "device-locking",
+            "general"
+          ],
+          "threats": [
+            "Device Theft",
+            "Unauthorized Access",
+            "Data Leakage"
+          ],
+          "audit_steps": [
+            "Check lock usage."
+          ],
+          "fix_steps": [
+            "Enable auto-lock."
+          ],
+          "family": "device-locking",
+          "parent": "DEV-16",
+          "duplicate_candidate": true,
+          "duplicate_group": "DUP-06",
+          "is_grouped": true
+        },
+        {
+          "id": "MOB-04",
+          "title": "Set auto-lock to immediate",
+          "domain": "devices",
+          "platform_environment": "mobile",
+          "control_type": "preventive",
+          "control_level": "technical",
+          "priority": "high",
+          "effort": "low",
+          "complexity": "low",
+          "risk_score": 36,
+          "user_status": "not_assessed",
+          "quick_win": false,
+          "tags": [
+            "mobile",
+            "account",
+            "access",
+            "data-exposure",
+            "device-locking",
+            "high"
+          ],
+          "threats": [
+            "Unauthorized Access",
+            "Data Exposure",
+            "Misconfiguration"
+          ],
+          "audit_steps": [
+            "Check auto-lock timing."
+          ],
+          "fix_steps": [
+            "Set to immediate."
+          ],
+          "family": "device-locking",
+          "parent": "DEV-16",
+          "duplicate_candidate": true,
+          "duplicate_group": "DUP-06",
+          "is_grouped": true
+        },
+        {
+          "id": "MOB-05",
+          "title": "Enable power button instant lock",
+          "domain": "devices",
+          "platform_environment": "mobile",
+          "control_type": "preventive",
+          "control_level": "technical",
+          "priority": "high",
+          "effort": "low",
+          "complexity": "low",
+          "risk_score": 36,
+          "user_status": "not_assessed",
+          "quick_win": false,
+          "tags": [
+            "mobile",
+            "account",
+            "access",
+            "data-exposure",
+            "device-locking",
+            "high"
+          ],
+          "threats": [
+            "Unauthorized Access",
+            "Data Exposure",
+            "Misconfiguration"
+          ],
+          "audit_steps": [
+            "Test lock behavior."
+          ],
+          "fix_steps": [
+            "Enable setting."
+          ],
+          "family": "device-locking",
+          "parent": "DEV-16",
+          "duplicate_candidate": true,
+          "duplicate_group": "DUP-06",
+          "is_grouped": true
+        },
+        {
+          "id": "MOB-14",
+          "title": "Set short screen timeout",
+          "domain": "devices",
+          "platform_environment": "mobile",
+          "control_type": "preventive",
+          "control_level": "technical",
+          "priority": "high",
+          "effort": "low",
+          "complexity": "low",
+          "risk_score": 36,
+          "user_status": "not_assessed",
+          "quick_win": false,
+          "tags": [
+            "mobile",
+            "physical",
+            "account",
+            "access",
+            "data-exposure",
+            "device-locking"
+          ],
+          "threats": [
+            "Unauthorized Access",
+            "Data Exposure",
+            "Misconfiguration"
+          ],
+          "audit_steps": [
+            "Check timeout setting."
+          ],
+          "fix_steps": [
+            "Reduce timeout."
+          ],
+          "family": "device-locking",
+          "parent": "DEV-16",
+          "duplicate_candidate": true,
+          "duplicate_group": "DUP-06",
+          "is_grouped": true
+        }
+      ]
+    },
+    {
+      "id": "DUP-07",
+      "goal": "privacy-protection",
+      "steps": [
+        {
+          "id": "PRIV-03",
+          "title": "Disable web activity tracking",
+          "domain": "devices",
+          "platform_environment": "mobile",
+          "control_type": "preventive",
+          "control_level": "technical",
+          "priority": "high",
+          "effort": "low",
+          "complexity": "low",
+          "risk_score": 36,
+          "user_status": "not_assessed",
+          "quick_win": false,
+          "tags": [
+            "security",
+            "mobile",
+            "privacy",
+            "tracking",
+            "privacy-protection"
+          ],
+          "threats": [
+            "Privacy Leakage",
+            "Tracking",
+            "Surveillance"
+          ],
+          "audit_steps": [
+            "Check activity controls."
+          ],
+          "fix_steps": [
+            "Disable tracking."
+          ],
+          "family": "privacy-protection",
+          "parent": null,
+          "duplicate_candidate": true,
+          "duplicate_group": "DUP-07",
+          "is_grouped": true
+        },
+        {
+          "id": "PRIV-04",
+          "title": "Disable location history",
+          "domain": "devices",
+          "platform_environment": "mobile",
+          "control_type": "preventive",
+          "control_level": "technical",
+          "priority": "high",
+          "effort": "low",
+          "complexity": "low",
+          "risk_score": 36,
+          "user_status": "not_assessed",
+          "quick_win": false,
+          "tags": [
+            "security",
+            "mobile",
+            "privacy",
+            "tracking",
+            "privacy-protection"
+          ],
+          "threats": [
+            "Privacy Leakage",
+            "Tracking",
+            "Surveillance"
+          ],
+          "audit_steps": [
+            "Check location history."
+          ],
+          "fix_steps": [
+            "Disable feature."
+          ],
+          "family": "privacy-protection",
+          "parent": null,
+          "duplicate_candidate": true,
+          "duplicate_group": "DUP-07",
+          "is_grouped": true
+        },
+        {
+          "id": "DEV-09",
+          "title": "Monitor trackers in apps",
+          "domain": "devices",
+          "platform_environment": "mobile",
+          "control_type": "detective",
+          "control_level": "strategic",
+          "priority": "medium",
+          "effort": "medium",
+          "complexity": "medium",
+          "risk_score": 18,
+          "user_status": "not_assessed",
+          "quick_win": false,
+          "tags": [
+            "device",
+            "mobile",
+            "privacy",
+            "tracking",
+            "malvertising",
+            "device-security"
+          ],
+          "threats": [
+            "Tracking",
+            "Malvertising",
+            "Session Hijacking"
+          ],
+          "audit_steps": [
+            "Use tracker analysis tools."
+          ],
+          "fix_steps": [
+            "Remove or replace invasive apps."
+          ],
+          "family": "device-security",
+          "parent": null,
+          "duplicate_candidate": true,
+          "duplicate_group": "DUP-07",
+          "is_grouped": true
+        },
+        {
+          "id": "PRIV-05",
+          "title": "Disable voice & audio activity storage",
+          "domain": "devices",
+          "platform_environment": "mobile",
+          "control_type": "preventive",
+          "control_level": "technical",
+          "priority": "medium",
+          "effort": "low",
+          "complexity": "low",
+          "risk_score": 12,
+          "user_status": "not_assessed",
+          "quick_win": false,
+          "tags": [
+            "security",
+            "mobile",
+            "privacy",
+            "tracking",
+            "device-security"
+          ],
+          "threats": [
+            "Privacy Leakage",
+            "Tracking",
+            "Surveillance"
+          ],
+          "audit_steps": [
+            "Check voice settings."
+          ],
+          "fix_steps": [
+            "Disable storage."
+          ],
+          "family": "device-security",
+          "parent": null,
+          "duplicate_candidate": true,
+          "duplicate_group": "DUP-07",
+          "is_grouped": true
+        },
+        {
+          "id": "PRIV-07",
+          "title": "Opt out of ad personalization",
+          "domain": "devices",
+          "platform_environment": "mobile",
+          "control_type": "preventive",
+          "control_level": "technical",
+          "priority": "medium",
+          "effort": "low",
+          "complexity": "low",
+          "risk_score": 12,
+          "user_status": "not_assessed",
+          "quick_win": false,
+          "tags": [
+            "security",
+            "mobile",
+            "privacy",
+            "tracking",
+            "privacy-protection"
+          ],
+          "threats": [
+            "Privacy Leakage",
+            "Tracking",
+            "Surveillance"
+          ],
+          "audit_steps": [
+            "Check ad settings."
+          ],
+          "fix_steps": [
+            "Enable opt-out."
+          ],
+          "family": "privacy-protection",
+          "parent": null,
+          "duplicate_candidate": true,
+          "duplicate_group": "DUP-07",
+          "is_grouped": true
+        },
+        {
+          "id": "PRIV-06",
+          "title": "Disable YouTube history tracking",
+          "domain": "devices",
+          "platform_environment": "mobile",
+          "control_type": "preventive",
+          "control_level": "technical",
+          "priority": "low",
+          "effort": "low",
+          "complexity": "low",
+          "risk_score": 3,
+          "user_status": "not_assessed",
+          "quick_win": false,
+          "tags": [
+            "security",
+            "mobile",
+            "privacy",
+            "tracking",
+            "privacy-protection"
+          ],
+          "threats": [
+            "Privacy Leakage",
+            "Tracking",
+            "Surveillance"
+          ],
+          "audit_steps": [
+            "Check history settings."
+          ],
+          "fix_steps": [
+            "Disable feature."
+          ],
+          "family": "privacy-protection",
+          "parent": null,
+          "duplicate_candidate": true,
+          "duplicate_group": "DUP-07",
+          "is_grouped": true
+        }
+      ]
+    }
+  ],
+  "standalone_controls": [
+    {
+      "id": "IAM-01",
+      "title": "Use strong passwords",
+      "domain": "identity",
+      "platform_environment": "cloud",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "critical",
+      "effort": "medium",
+      "complexity": "low",
+      "risk_score": 64,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "identity",
+        "cloud",
+        "authentication",
+        "credentials",
+        "account"
+      ],
+      "threats": [
+        "Credential Theft",
+        "Account Takeover",
+        "Phishing"
+      ],
+      "audit_steps": [
+        "Check password length >=12 and no reuse."
+      ],
+      "fix_steps": [
+        "Use password manager to generate unique 12+ char passwords."
+      ],
+      "family": "authentication",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "IAM-02",
+      "title": "Avoid password reuse",
+      "domain": "identity",
+      "platform_environment": "cloud",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "critical",
+      "effort": "medium",
+      "complexity": "medium",
+      "risk_score": 64,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "identity",
+        "cloud",
+        "authentication",
+        "credentials",
+        "account"
+      ],
+      "threats": [
+        "Credential Theft",
+        "Account Takeover",
+        "Phishing"
+      ],
+      "audit_steps": [
+        "Check password manager for reused passwords."
+      ],
+      "fix_steps": [
+        "Replace reused passwords with unique generated passwords."
+      ],
+      "family": "authentication",
+      "parent": "IAM-01",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "IAM-03",
+      "title": "Use a password manager",
+      "domain": "identity",
+      "platform_environment": "cloud",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "critical",
+      "effort": "medium",
+      "complexity": "medium",
+      "risk_score": 64,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "identity",
+        "cloud",
+        "authentication",
+        "credentials",
+        "account"
+      ],
+      "threats": [
+        "Credential Theft",
+        "Account Takeover",
+        "Phishing"
+      ],
+      "audit_steps": [
+        "Check password manager is installed and used for key accounts."
+      ],
+      "fix_steps": [
+        "Adopt a reputable password manager and migrate credentials."
+      ],
+      "family": "authentication",
+      "parent": "IAM-01",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "IAM-04",
+      "title": "Avoid sharing passwords",
+      "domain": "identity",
+      "platform_environment": "cloud",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "identity",
+        "cloud",
+        "authentication",
+        "credentials",
+        "account"
+      ],
+      "threats": [
+        "Credential Theft",
+        "Account Takeover",
+        "Phishing"
+      ],
+      "audit_steps": [
+        "Review whether any passwords are shared directly."
+      ],
+      "fix_steps": [
+        "Use password-manager sharing features or create separate accounts."
+      ],
+      "family": "authentication",
+      "parent": "IAM-01",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "IAM-05",
+      "title": "Enable MFA",
+      "domain": "identity",
+      "platform_environment": "cloud",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "critical",
+      "effort": "medium",
+      "complexity": "low",
+      "risk_score": 64,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "identity",
+        "cloud",
+        "account",
+        "access",
+        "data-exposure",
+        "identity-access"
+      ],
+      "threats": [
+        "Unauthorized Access",
+        "Data Exposure",
+        "Misconfiguration"
+      ],
+      "audit_steps": [
+        "Check MFA status on email banking cloud and social accounts."
+      ],
+      "fix_steps": [
+        "Enable authenticator app passkey or hardware key."
+      ],
+      "family": "identity-access",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "IAM-06",
+      "title": "Secure MFA backup codes",
+      "domain": "identity",
+      "platform_environment": "cloud",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "identity",
+        "cloud",
+        "mfa",
+        "backup",
+        "account",
+        "credentials"
+      ],
+      "threats": [
+        "Credential Theft",
+        "Account Takeover",
+        "Phishing"
+      ],
+      "audit_steps": [
+        "Check backup codes are stored securely offline or encrypted."
+      ],
+      "fix_steps": [
+        "Regenerate and securely store backup codes."
+      ],
+      "family": "multi-factor-authentication",
+      "parent": "IAM-05",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "IAM-07",
+      "title": "Enable breach alerts",
+      "domain": "identity",
+      "platform_environment": "cloud",
+      "control_type": "detective",
+      "control_level": "strategic",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "identity",
+        "cloud",
+        "credentials",
+        "access",
+        "data-exposure",
+        "incident-response"
+      ],
+      "threats": [
+        "Unauthorized Access",
+        "Data Exposure",
+        "Misconfiguration"
+      ],
+      "audit_steps": [
+        "Check whether email addresses are monitored for breaches."
+      ],
+      "fix_steps": [
+        "Register email with a breach-monitoring service."
+      ],
+      "family": "incident-response",
+      "parent": "IR-01",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "IAM-08",
+      "title": "Shield password or PIN entry in public",
+      "domain": "identity",
+      "platform_environment": "physical",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "medium",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 16,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "identity",
+        "physical",
+        "authentication",
+        "credentials",
+        "account"
+      ],
+      "threats": [
+        "Credential Theft",
+        "Account Takeover",
+        "Phishing"
+      ],
+      "audit_steps": [
+        "Observe login behavior in public spaces."
+      ],
+      "fix_steps": [
+        "Cover keypad/screen and avoid visible password entry."
+      ],
+      "family": "authentication",
+      "parent": "PHY-01",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "IAM-09",
+      "title": "Rotate critical passwords",
+      "domain": "identity",
+      "platform_environment": "cloud",
+      "control_type": "corrective",
+      "control_level": "technical",
+      "priority": "medium",
+      "effort": "medium",
+      "complexity": "medium",
+      "risk_score": 16,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "identity",
+        "cloud",
+        "authentication",
+        "credentials",
+        "account"
+      ],
+      "threats": [
+        "Credential Theft",
+        "Account Takeover",
+        "Phishing"
+      ],
+      "audit_steps": [
+        "Check last password change date for critical accounts."
+      ],
+      "fix_steps": [
+        "Rotate passwords for email banking and password manager annually or after breach."
+      ],
+      "family": "authentication",
+      "parent": "IAM-01",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "IAM-10",
+      "title": "Disable browser password saving",
+      "domain": "identity",
+      "platform_environment": "desktop",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "identity",
+        "desktop",
+        "authentication",
+        "browser",
+        "credentials"
+      ],
+      "threats": [
+        "Credential Theft",
+        "Account Takeover",
+        "Phishing"
+      ],
+      "audit_steps": [
+        "Review browser saved-password list."
+      ],
+      "fix_steps": [
+        "Disable browser password saving and move credentials to password manager."
+      ],
+      "family": "authentication",
+      "parent": "IAM-01",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "IAM-11",
+      "title": "Avoid logging in on other people’s devices",
+      "domain": "identity",
+      "platform_environment": "cloud",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 27,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "identity",
+        "cloud",
+        "session",
+        "access",
+        "data-exposure",
+        "identity-access"
+      ],
+      "threats": [
+        "Unauthorized Access",
+        "Data Exposure",
+        "Misconfiguration"
+      ],
+      "audit_steps": [
+        "Review account login history for unfamiliar devices."
+      ],
+      "fix_steps": [
+        "Use trusted devices only; if necessary use private mode and log out."
+      ],
+      "family": "identity-access",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "IAM-12",
+      "title": "Avoid password hints",
+      "domain": "identity",
+      "platform_environment": "cloud",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "medium",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 16,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "identity",
+        "cloud",
+        "authentication",
+        "account",
+        "credentials"
+      ],
+      "threats": [
+        "Credential Theft",
+        "Account Takeover",
+        "Phishing"
+      ],
+      "audit_steps": [
+        "Check accounts that support password hints."
+      ],
+      "fix_steps": [
+        "Use random answers or disable hints where possible."
+      ],
+      "family": "authentication",
+      "parent": "IAM-01",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "IAM-13",
+      "title": "Do not answer security questions truthfully",
+      "domain": "identity",
+      "platform_environment": "cloud",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "identity",
+        "cloud",
+        "account",
+        "access",
+        "data-exposure",
+        "authentication"
+      ],
+      "threats": [
+        "Unauthorized Access",
+        "Data Exposure",
+        "Misconfiguration"
+      ],
+      "audit_steps": [
+        "Review security-question answers."
+      ],
+      "fix_steps": [
+        "Use random stored answers in password manager."
+      ],
+      "family": "authentication",
+      "parent": "IAM-01",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "IAM-14",
+      "title": "Do not use a short 4-digit PIN",
+      "domain": "identity",
+      "platform_environment": "cross-platform",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "identity",
+        "cross-platform",
+        "credentials",
+        "account",
+        "authentication"
+      ],
+      "threats": [
+        "Credential Theft",
+        "Account Takeover",
+        "Phishing"
+      ],
+      "audit_steps": [
+        "Check phone/computer unlock method."
+      ],
+      "fix_steps": [
+        "Use longer PIN passphrase or strong password."
+      ],
+      "family": "authentication",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "IAM-16",
+      "title": "Use passkeys",
+      "domain": "identity",
+      "platform_environment": "cloud",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "medium",
+      "complexity": "medium",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "identity",
+        "cloud",
+        "authentication",
+        "credentials",
+        "account"
+      ],
+      "threats": [
+        "Credential Theft",
+        "Account Takeover",
+        "Phishing"
+      ],
+      "audit_steps": [
+        "Check supported services for passkey enrollment."
+      ],
+      "fix_steps": [
+        "Create passkeys for major accounts."
+      ],
+      "family": "authentication",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "IAM-17",
+      "title": "Avoid using the same password manager to generate OTPs",
+      "domain": "identity",
+      "platform_environment": "cloud",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "medium",
+      "effort": "medium",
+      "complexity": "medium",
+      "risk_score": 24,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "identity",
+        "cloud",
+        "authentication",
+        "credentials",
+        "account"
+      ],
+      "threats": [
+        "Credential Theft",
+        "Account Takeover",
+        "Phishing"
+      ],
+      "audit_steps": [
+        "Review where OTP seeds are stored."
+      ],
+      "fix_steps": [
+        "Move OTPs to separate authenticator or hardware key."
+      ],
+      "family": "multi-factor-authentication",
+      "parent": "IAM-05",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "IAM-18",
+      "title": "Avoid weak face unlock methods",
+      "domain": "identity",
+      "platform_environment": "cross-platform",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "medium",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 16,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "identity",
+        "cross-platform",
+        "account",
+        "access",
+        "data-exposure",
+        "identity-access"
+      ],
+      "threats": [
+        "Unauthorized Access",
+        "Data Exposure",
+        "Misconfiguration"
+      ],
+      "audit_steps": [
+        "Review biometric unlock settings and device security level."
+      ],
+      "fix_steps": [
+        "Use strong PIN/password or secure biometric implementation."
+      ],
+      "family": "identity-access",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "IAM-19",
+      "title": "Watch out for hardware keyloggers",
+      "domain": "identity",
+      "platform_environment": "physical",
+      "control_type": "detective",
+      "control_level": "behavioral",
+      "priority": "medium",
+      "effort": "low",
+      "complexity": "medium",
+      "risk_score": 8,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "identity",
+        "physical",
+        "credentials",
+        "access",
+        "data-exposure",
+        "physical-security"
+      ],
+      "threats": [
+        "Unauthorized Access",
+        "Data Exposure",
+        "Misconfiguration"
+      ],
+      "audit_steps": [
+        "Inspect keyboard and USB connections after device is unattended."
+      ],
+      "fix_steps": [
+        "Remove suspicious devices and change exposed passwords."
+      ],
+      "family": "physical-security",
+      "parent": "PHY-01",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "IAM-20",
+      "title": "Use a hardware security key",
+      "domain": "identity",
+      "platform_environment": "cloud",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "medium",
+      "complexity": "medium",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "identity",
+        "cloud",
+        "account",
+        "credentials",
+        "multi-factor-authentication"
+      ],
+      "threats": [
+        "Credential Theft",
+        "Account Takeover",
+        "Phishing"
+      ],
+      "audit_steps": [
+        "Check whether critical accounts support security keys."
+      ],
+      "fix_steps": [
+        "Register at least two hardware keys for recovery redundancy."
+      ],
+      "family": "multi-factor-authentication",
+      "parent": "IAM-05",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "IAM-21",
+      "title": "Consider an offline password manager for high-security",
+      "domain": "identity",
+      "platform_environment": "desktop",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "medium",
+      "effort": "medium",
+      "complexity": "medium",
+      "risk_score": 16,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "identity",
+        "desktop",
+        "authentication",
+        "credentials",
+        "account"
+      ],
+      "threats": [
+        "Credential Theft",
+        "Account Takeover",
+        "Phishing"
+      ],
+      "audit_steps": [
+        "Check password storage model."
+      ],
+      "fix_steps": [
+        "Use encrypted offline vault with secure backups."
+      ],
+      "family": "authentication",
+      "parent": "IAM-01",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "IAM-22",
+      "title": "Use unique account identifiers",
+      "domain": "identity",
+      "platform_environment": "cloud",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "medium",
+      "effort": "medium",
+      "complexity": "medium",
+      "risk_score": 16,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "identity",
+        "cloud",
+        "account",
+        "access",
+        "data-exposure",
+        "identity-access"
+      ],
+      "threats": [
+        "Unauthorized Access",
+        "Data Exposure",
+        "Misconfiguration"
+      ],
+      "audit_steps": [
+        "Review repeated usernames/emails across accounts."
+      ],
+      "fix_steps": [
+        "Use aliases custom domains or separate numbers."
+      ],
+      "family": "identity-access",
+      "parent": "IAM-01",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "DEV-01",
+      "title": "Encrypt your mobile device",
+      "domain": "devices",
+      "platform_environment": "mobile",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "critical",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 48,
+      "user_status": "not_assessed",
+      "quick_win": true,
+      "tags": [
+        "device",
+        "mobile",
+        "encryption",
+        "data",
+        "data-loss",
+        "ransomware"
+      ],
+      "threats": [
+        "Data Loss",
+        "Ransomware",
+        "Financial Fraud"
+      ],
+      "audit_steps": [
+        "Check device encryption status in settings."
+      ],
+      "fix_steps": [
+        "Enable full disk encryption (default on modern devices)."
+      ],
+      "family": "data-encryption",
+      "parent": "DAT-07",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "DEV-02",
+      "title": "Turn off unused connectivity (Wi-Fi, Bluetooth, NFC)",
+      "domain": "devices",
+      "platform_environment": "mobile",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 24,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "device",
+        "mobile",
+        "wifi",
+        "network",
+        "network-intrusion"
+      ],
+      "threats": [
+        "Network Intrusion",
+        "Traffic Interception",
+        "Unauthorized Access"
+      ],
+      "audit_steps": [
+        "Review connectivity settings."
+      ],
+      "fix_steps": [
+        "Disable unused radios when not needed."
+      ],
+      "family": "network-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "DEV-03",
+      "title": "Keep app count minimal",
+      "domain": "devices",
+      "platform_environment": "mobile",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "medium",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 12,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "device",
+        "mobile",
+        "software",
+        "access",
+        "data-exposure",
+        "device-security"
+      ],
+      "threats": [
+        "Unauthorized Access",
+        "Data Exposure",
+        "Misconfiguration"
+      ],
+      "audit_steps": [
+        "Review installed apps list."
+      ],
+      "fix_steps": [
+        "Uninstall unused apps."
+      ],
+      "family": "device-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "DEV-05",
+      "title": "Install apps only from official stores",
+      "domain": "devices",
+      "platform_environment": "mobile",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "critical",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "device",
+        "mobile",
+        "software",
+        "access",
+        "data-exposure",
+        "software-installation"
+      ],
+      "threats": [
+        "Unauthorized Access",
+        "Data Exposure",
+        "Misconfiguration"
+      ],
+      "audit_steps": [
+        "Check app installation sources."
+      ],
+      "fix_steps": [
+        "Disable unknown sources."
+      ],
+      "family": "software-installation",
+      "parent": "HUM-05",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "DEV-06",
+      "title": "Set a carrier PIN",
+      "domain": "devices",
+      "platform_environment": "mobile",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "device",
+        "mobile",
+        "account",
+        "credentials",
+        "authentication"
+      ],
+      "threats": [
+        "Credential Theft",
+        "Account Takeover",
+        "Phishing"
+      ],
+      "audit_steps": [
+        "Check carrier security settings."
+      ],
+      "fix_steps": [
+        "Enable SIM PIN or carrier PIN."
+      ],
+      "family": "authentication",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "DEV-07",
+      "title": "Avoid public charging stations (juice jacking)",
+      "domain": "devices",
+      "platform_environment": "mobile",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 18,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "device",
+        "mobile",
+        "access",
+        "data-exposure",
+        "physical-security",
+        "high"
+      ],
+      "threats": [
+        "Unauthorized Access",
+        "Data Exposure",
+        "Misconfiguration"
+      ],
+      "audit_steps": [
+        "Review charging behavior."
+      ],
+      "fix_steps": [
+        "Use wall charger or power bank."
+      ],
+      "family": "physical-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "DEV-08",
+      "title": "Enable device wipe after failed attempts",
+      "domain": "devices",
+      "platform_environment": "mobile",
+      "control_type": "responsive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 24,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "device",
+        "mobile",
+        "data",
+        "access",
+        "data-exposure",
+        "device-security"
+      ],
+      "threats": [
+        "Unauthorized Access",
+        "Data Exposure",
+        "Misconfiguration"
+      ],
+      "audit_steps": [
+        "Check device security settings."
+      ],
+      "fix_steps": [
+        "Enable auto-wipe after failed attempts."
+      ],
+      "family": "device-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "DEV-10",
+      "title": "Use a mobile firewall",
+      "domain": "devices",
+      "platform_environment": "mobile",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "medium",
+      "effort": "medium",
+      "complexity": "medium",
+      "risk_score": 12,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "device",
+        "mobile",
+        "firewall",
+        "network",
+        "malware",
+        "exploitation"
+      ],
+      "threats": [
+        "Malware",
+        "Remote Exploitation",
+        "Privilege Escalation"
+      ],
+      "audit_steps": [
+        "Check firewall app usage."
+      ],
+      "fix_steps": [
+        "Install and configure firewall."
+      ],
+      "family": "malware-protection",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "DEV-12",
+      "title": "Watch out for stalkerware",
+      "domain": "devices",
+      "platform_environment": "mobile",
+      "control_type": "responsive",
+      "control_level": "behavioral",
+      "priority": "critical",
+      "effort": "medium",
+      "complexity": "medium",
+      "risk_score": 64,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "device",
+        "mobile",
+        "privacy",
+        "tracking",
+        "incident-response"
+      ],
+      "threats": [
+        "Privacy Leakage",
+        "Tracking",
+        "Surveillance"
+      ],
+      "audit_steps": [
+        "Check unusual device behavior."
+      ],
+      "fix_steps": [
+        "Factory reset and scan device."
+      ],
+      "family": "incident-response",
+      "parent": "IR-01",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "DEV-14",
+      "title": "Update the operating system",
+      "domain": "devices",
+      "platform_environment": "desktop",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "critical",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 48,
+      "user_status": "not_assessed",
+      "quick_win": true,
+      "tags": [
+        "device",
+        "desktop",
+        "software",
+        "access",
+        "data-exposure",
+        "patch-management"
+      ],
+      "threats": [
+        "Unauthorized Access",
+        "Data Exposure",
+        "Misconfiguration"
+      ],
+      "audit_steps": [
+        "Check OS version and patch level."
+      ],
+      "fix_steps": [
+        "Enable automatic updates."
+      ],
+      "family": "patch-management",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "DEV-17",
+      "title": "Avoid using admin/root account for daily use",
+      "domain": "devices",
+      "platform_environment": "desktop",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "medium",
+      "complexity": "medium",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "device",
+        "desktop",
+        "account",
+        "malware",
+        "exploitation",
+        "device-security"
+      ],
+      "threats": [
+        "Malware",
+        "Remote Exploitation",
+        "Privilege Escalation"
+      ],
+      "audit_steps": [
+        "Check account privileges."
+      ],
+      "fix_steps": [
+        "Use standard user account."
+      ],
+      "family": "device-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "DEV-18",
+      "title": "Use a firewall",
+      "domain": "devices",
+      "platform_environment": "desktop",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "medium",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "device",
+        "desktop",
+        "firewall",
+        "network",
+        "malware",
+        "exploitation"
+      ],
+      "threats": [
+        "Malware",
+        "Remote Exploitation",
+        "Privilege Escalation"
+      ],
+      "audit_steps": [
+        "Check firewall status."
+      ],
+      "fix_steps": [
+        "Enable OS or third-party firewall."
+      ],
+      "family": "malware-protection",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "DEV-19",
+      "title": "Review installed apps",
+      "domain": "devices",
+      "platform_environment": "desktop",
+      "control_type": "detective",
+      "control_level": "strategic",
+      "priority": "medium",
+      "effort": "medium",
+      "complexity": "low",
+      "risk_score": 12,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "device",
+        "desktop",
+        "software",
+        "access",
+        "data-exposure",
+        "device-security"
+      ],
+      "threats": [
+        "Unauthorized Access",
+        "Data Exposure",
+        "Misconfiguration"
+      ],
+      "audit_steps": [
+        "Audit installed apps."
+      ],
+      "fix_steps": [
+        "Remove unnecessary apps."
+      ],
+      "family": "device-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "DEV-20",
+      "title": "Disable unused services",
+      "domain": "devices",
+      "platform_environment": "desktop",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "medium",
+      "effort": "medium",
+      "complexity": "medium",
+      "risk_score": 12,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "device",
+        "desktop",
+        "software",
+        "access",
+        "data-exposure",
+        "device-security"
+      ],
+      "threats": [
+        "Unauthorized Access",
+        "Data Exposure",
+        "Misconfiguration"
+      ],
+      "audit_steps": [
+        "Review running services."
+      ],
+      "fix_steps": [
+        "Disable unused services."
+      ],
+      "family": "device-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "DEV-21",
+      "title": "Physically secure device",
+      "domain": "devices",
+      "platform_environment": "physical",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 27,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "device",
+        "physical",
+        "device-theft",
+        "access",
+        "device-security",
+        "general"
+      ],
+      "threats": [
+        "Device Theft",
+        "Unauthorized Access",
+        "Data Leakage"
+      ],
+      "audit_steps": [
+        "Observe device handling."
+      ],
+      "fix_steps": [
+        "Use locks and secure storage."
+      ],
+      "family": "device-security",
+      "parent": "PHY-01",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "DEV-22",
+      "title": "Enable malware protection",
+      "domain": "devices",
+      "platform_environment": "desktop",
+      "control_type": "detective",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 27,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "device",
+        "desktop",
+        "software",
+        "malware",
+        "exploitation",
+        "malware-protection"
+      ],
+      "threats": [
+        "Malware",
+        "Remote Exploitation",
+        "Privilege Escalation"
+      ],
+      "audit_steps": [
+        "Check AV status."
+      ],
+      "fix_steps": [
+        "Enable built-in or reputable AV."
+      ],
+      "family": "malware-protection",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "DEV-23",
+      "title": "Avoid unknown USB devices",
+      "domain": "devices",
+      "platform_environment": "desktop",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "critical",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "device",
+        "desktop",
+        "malware",
+        "exploitation",
+        "physical-security",
+        "general"
+      ],
+      "threats": [
+        "Malware",
+        "Remote Exploitation",
+        "Privilege Escalation"
+      ],
+      "audit_steps": [
+        "Monitor USB usage."
+      ],
+      "fix_steps": [
+        "Use trusted devices only."
+      ],
+      "family": "physical-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "APP-01",
+      "title": "Verify websites before login",
+      "domain": "apps",
+      "platform_environment": "desktop",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "critical",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 64,
+      "user_status": "not_assessed",
+      "quick_win": true,
+      "tags": [
+        "web",
+        "desktop",
+        "credentials",
+        "account",
+        "authentication"
+      ],
+      "threats": [
+        "Credential Theft",
+        "Account Takeover",
+        "Phishing"
+      ],
+      "audit_steps": [
+        "Check URL certificate and domain spelling."
+      ],
+      "fix_steps": [
+        "Use bookmarks for critical sites and verify URLs."
+      ],
+      "family": "authentication",
+      "parent": "HUM-01",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "APP-02",
+      "title": "Use a private browser",
+      "domain": "apps",
+      "platform_environment": "desktop",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "medium",
+      "complexity": "medium",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "web",
+        "desktop",
+        "browser",
+        "privacy",
+        "tracking",
+        "malvertising"
+      ],
+      "threats": [
+        "Tracking",
+        "Malvertising",
+        "Session Hijacking"
+      ],
+      "audit_steps": [
+        "Check browser settings and vendor."
+      ],
+      "fix_steps": [
+        "Switch to hardened privacy-focused browser."
+      ],
+      "family": "browser-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "APP-03",
+      "title": "Use a private search engine",
+      "domain": "apps",
+      "platform_environment": "desktop",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "medium",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 12,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "web",
+        "desktop",
+        "privacy",
+        "tracking",
+        "malvertising",
+        "browser-security"
+      ],
+      "threats": [
+        "Tracking",
+        "Malvertising",
+        "Session Hijacking"
+      ],
+      "audit_steps": [
+        "Check default search engine."
+      ],
+      "fix_steps": [
+        "Switch to privacy-focused search provider."
+      ],
+      "family": "browser-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "APP-04",
+      "title": "Keep browser updated",
+      "domain": "apps",
+      "platform_environment": "desktop",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "critical",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 48,
+      "user_status": "not_assessed",
+      "quick_win": true,
+      "tags": [
+        "web",
+        "desktop",
+        "browser",
+        "software",
+        "malware",
+        "exploitation"
+      ],
+      "threats": [
+        "Malware",
+        "Remote Exploitation",
+        "Privilege Escalation"
+      ],
+      "audit_steps": [
+        "Check browser version."
+      ],
+      "fix_steps": [
+        "Enable auto-updates."
+      ],
+      "family": "patch-management",
+      "parent": "DEV-14",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "APP-05",
+      "title": "Remove unused extensions",
+      "domain": "apps",
+      "platform_environment": "desktop",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "web",
+        "desktop",
+        "browser",
+        "privacy",
+        "tracking",
+        "malvertising"
+      ],
+      "threats": [
+        "Tracking",
+        "Malvertising",
+        "Session Hijacking"
+      ],
+      "audit_steps": [
+        "Audit installed extensions."
+      ],
+      "fix_steps": [
+        "Remove untrusted or unused extensions."
+      ],
+      "family": "browser-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "APP-06",
+      "title": "Block ads and trackers",
+      "domain": "apps",
+      "platform_environment": "desktop",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "web",
+        "desktop",
+        "network",
+        "tracking",
+        "malvertising",
+        "browser-security"
+      ],
+      "threats": [
+        "Tracking",
+        "Malvertising",
+        "Session Hijacking"
+      ],
+      "audit_steps": [
+        "Check ad-blocker status."
+      ],
+      "fix_steps": [
+        "Install reputable blocker (e.g. uBlock)."
+      ],
+      "family": "browser-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "APP-08",
+      "title": "Manage and clear cookies regularly",
+      "domain": "apps",
+      "platform_environment": "desktop",
+      "control_type": "corrective",
+      "control_level": "technical",
+      "priority": "medium",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 12,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "web",
+        "desktop",
+        "privacy",
+        "session",
+        "tracking",
+        "malvertising"
+      ],
+      "threats": [
+        "Tracking",
+        "Malvertising",
+        "Session Hijacking"
+      ],
+      "audit_steps": [
+        "Review stored cookies."
+      ],
+      "fix_steps": [
+        "Clear regularly or auto-delete."
+      ],
+      "family": "browser-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "APP-09",
+      "title": "Use HTTPS-only mode",
+      "domain": "apps",
+      "platform_environment": "desktop",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "critical",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "web",
+        "desktop",
+        "communication",
+        "tracking",
+        "malvertising",
+        "browser-security"
+      ],
+      "threats": [
+        "Tracking",
+        "Malvertising",
+        "Session Hijacking"
+      ],
+      "audit_steps": [
+        "Check for HTTPS in URL."
+      ],
+      "fix_steps": [
+        "Enable HTTPS-only mode."
+      ],
+      "family": "browser-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "APP-10",
+      "title": "Disable browser password saving",
+      "domain": "apps",
+      "platform_environment": "desktop",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "web",
+        "desktop",
+        "authentication",
+        "browser",
+        "credentials"
+      ],
+      "threats": [
+        "Credential Theft",
+        "Account Takeover",
+        "Phishing"
+      ],
+      "audit_steps": [
+        "Check browser password settings."
+      ],
+      "fix_steps": [
+        "Disable and use password manager."
+      ],
+      "family": "authentication",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "APP-11",
+      "title": "Disable sensitive autofill",
+      "domain": "apps",
+      "platform_environment": "desktop",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "medium",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 12,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "web",
+        "desktop",
+        "browser",
+        "data",
+        "tracking",
+        "malvertising"
+      ],
+      "threats": [
+        "Tracking",
+        "Malvertising",
+        "Session Hijacking"
+      ],
+      "audit_steps": [
+        "Check autofill settings."
+      ],
+      "fix_steps": [
+        "Disable for sensitive fields."
+      ],
+      "family": "browser-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "APP-12",
+      "title": "Disable site notifications",
+      "domain": "apps",
+      "platform_environment": "desktop",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "medium",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 12,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "web",
+        "desktop",
+        "network",
+        "tracking",
+        "malvertising",
+        "browser-security"
+      ],
+      "threats": [
+        "Tracking",
+        "Malvertising",
+        "Session Hijacking"
+      ],
+      "audit_steps": [
+        "Review notification permissions."
+      ],
+      "fix_steps": [
+        "Block or remove permissions."
+      ],
+      "family": "browser-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "APP-13",
+      "title": "Disable automatic downloads",
+      "domain": "apps",
+      "platform_environment": "desktop",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 27,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "web",
+        "desktop",
+        "software",
+        "tracking",
+        "malvertising",
+        "browser-security"
+      ],
+      "threats": [
+        "Tracking",
+        "Malvertising",
+        "Session Hijacking"
+      ],
+      "audit_steps": [
+        "Check browser download settings."
+      ],
+      "fix_steps": [
+        "Disable auto-download."
+      ],
+      "family": "browser-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "APP-14",
+      "title": "Restrict camera and microphone access",
+      "domain": "apps",
+      "platform_environment": "desktop",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "critical",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 48,
+      "user_status": "not_assessed",
+      "quick_win": true,
+      "tags": [
+        "web",
+        "desktop",
+        "privacy",
+        "tracking",
+        "permission-management"
+      ],
+      "threats": [
+        "Privacy Leakage",
+        "Tracking",
+        "Surveillance"
+      ],
+      "audit_steps": [
+        "Audit site permissions."
+      ],
+      "fix_steps": [
+        "Revoke unnecessary access."
+      ],
+      "family": "permission-management",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "APP-15",
+      "title": "Use private/incognito mode on shared devices",
+      "domain": "apps",
+      "platform_environment": "desktop",
+      "control_type": "corrective",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 27,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "web",
+        "desktop",
+        "session",
+        "access",
+        "data-exposure",
+        "browser-security"
+      ],
+      "threats": [
+        "Unauthorized Access",
+        "Data Exposure",
+        "Misconfiguration"
+      ],
+      "audit_steps": [
+        "Check browsing mode usage."
+      ],
+      "fix_steps": [
+        "Use incognito for shared/public devices."
+      ],
+      "family": "browser-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "APP-16",
+      "title": "Enable DNS-over-HTTPS",
+      "domain": "apps",
+      "platform_environment": "desktop",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "medium",
+      "complexity": "medium",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "web",
+        "desktop",
+        "network",
+        "tracking",
+        "malvertising",
+        "network-security"
+      ],
+      "threats": [
+        "Tracking",
+        "Malvertising",
+        "Session Hijacking"
+      ],
+      "audit_steps": [
+        "Check DNS settings."
+      ],
+      "fix_steps": [
+        "Enable DoH in browser or OS."
+      ],
+      "family": "network-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "APP-17",
+      "title": "Reduce browser fingerprinting",
+      "domain": "apps",
+      "platform_environment": "desktop",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "medium",
+      "effort": "medium",
+      "complexity": "medium",
+      "risk_score": 12,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "web",
+        "desktop",
+        "browser",
+        "privacy",
+        "tracking",
+        "malvertising"
+      ],
+      "threats": [
+        "Tracking",
+        "Malvertising",
+        "Session Hijacking"
+      ],
+      "audit_steps": [
+        "Test fingerprint uniqueness."
+      ],
+      "fix_steps": [
+        "Use privacy tools and standard configs."
+      ],
+      "family": "browser-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "APP-18",
+      "title": "Use browser profiles",
+      "domain": "apps",
+      "platform_environment": "desktop",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "medium",
+      "effort": "medium",
+      "complexity": "medium",
+      "risk_score": 12,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "web",
+        "desktop",
+        "session",
+        "privacy",
+        "tracking"
+      ],
+      "threats": [
+        "Privacy Leakage",
+        "Tracking",
+        "Surveillance"
+      ],
+      "audit_steps": [
+        "Check profile usage."
+      ],
+      "fix_steps": [
+        "Create separate profiles/containers."
+      ],
+      "family": "browser-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "COM-01",
+      "title": "Use separate email addresses",
+      "domain": "communication",
+      "platform_environment": "cloud",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "medium",
+      "effort": "medium",
+      "complexity": "medium",
+      "risk_score": 16,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "communication",
+        "cloud",
+        "email",
+        "account",
+        "phishing",
+        "social-engineering"
+      ],
+      "threats": [
+        "Phishing",
+        "Social Engineering",
+        "Data Exposure"
+      ],
+      "audit_steps": [
+        "Review email usage patterns."
+      ],
+      "fix_steps": [
+        "Create separate accounts for critical vs non-critical."
+      ],
+      "family": "email-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "COM-02",
+      "title": "Keep primary email private",
+      "domain": "communication",
+      "platform_environment": "cloud",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "medium",
+      "complexity": "medium",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "communication",
+        "cloud",
+        "email",
+        "account",
+        "phishing",
+        "social-engineering"
+      ],
+      "threats": [
+        "Phishing",
+        "Social Engineering",
+        "Data Exposure"
+      ],
+      "audit_steps": [
+        "Search for public exposure."
+      ],
+      "fix_steps": [
+        "Remove from public sources."
+      ],
+      "family": "email-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "COM-03",
+      "title": "Secure email with MFA",
+      "domain": "communication",
+      "platform_environment": "cloud",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "critical",
+      "effort": "medium",
+      "complexity": "low",
+      "risk_score": 64,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "communication",
+        "cloud",
+        "authentication",
+        "mfa",
+        "email",
+        "account"
+      ],
+      "threats": [
+        "Credential Theft",
+        "Account Takeover",
+        "Phishing"
+      ],
+      "audit_steps": [
+        "Audit email security settings."
+      ],
+      "fix_steps": [
+        "Apply password + MFA."
+      ],
+      "family": "multi-factor-authentication",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "COM-04",
+      "title": "Block remote email content",
+      "domain": "communication",
+      "platform_environment": "desktop",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 24,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "communication",
+        "desktop",
+        "privacy",
+        "tracking",
+        "communication-security"
+      ],
+      "threats": [
+        "Privacy Leakage",
+        "Tracking",
+        "Surveillance"
+      ],
+      "audit_steps": [
+        "Check email client settings."
+      ],
+      "fix_steps": [
+        "Disable remote image loading."
+      ],
+      "family": "communication-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "COM-05",
+      "title": "Avoid sharing sensitive data via email",
+      "domain": "communication",
+      "platform_environment": "cloud",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "critical",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 48,
+      "user_status": "not_assessed",
+      "quick_win": true,
+      "tags": [
+        "communication",
+        "cloud",
+        "email",
+        "data",
+        "phishing",
+        "social-engineering"
+      ],
+      "threats": [
+        "Phishing",
+        "Social Engineering",
+        "Data Exposure"
+      ],
+      "audit_steps": [
+        "Review sent emails."
+      ],
+      "fix_steps": [
+        "Use encrypted channels instead."
+      ],
+      "family": "email-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "COM-06",
+      "title": "Limit email app connections",
+      "domain": "communication",
+      "platform_environment": "cloud",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "communication",
+        "cloud",
+        "email",
+        "account",
+        "phishing",
+        "social-engineering"
+      ],
+      "threats": [
+        "Phishing",
+        "Social Engineering",
+        "Data Exposure"
+      ],
+      "audit_steps": [
+        "Review connected apps."
+      ],
+      "fix_steps": [
+        "Revoke unnecessary access."
+      ],
+      "family": "email-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "COM-07",
+      "title": "Use encrypted email",
+      "domain": "communication",
+      "platform_environment": "cloud",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "medium",
+      "effort": "medium",
+      "complexity": "medium",
+      "risk_score": 12,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "communication",
+        "cloud",
+        "email",
+        "encryption",
+        "phishing",
+        "social-engineering"
+      ],
+      "threats": [
+        "Phishing",
+        "Social Engineering",
+        "Data Exposure"
+      ],
+      "audit_steps": [
+        "Check provider capabilities."
+      ],
+      "fix_steps": [
+        "Switch to secure provider."
+      ],
+      "family": "data-encryption",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "COM-08",
+      "title": "Use encrypted messaging",
+      "domain": "communication",
+      "platform_environment": "mobile",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "critical",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "communication",
+        "mobile",
+        "encryption",
+        "data-loss",
+        "ransomware",
+        "data-encryption"
+      ],
+      "threats": [
+        "Data Loss",
+        "Ransomware",
+        "Financial Fraud"
+      ],
+      "audit_steps": [
+        "Check app encryption."
+      ],
+      "fix_steps": [
+        "Use trusted encrypted apps."
+      ],
+      "family": "data-encryption",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "COM-09",
+      "title": "Verify recipient identity",
+      "domain": "communication",
+      "platform_environment": "cloud",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "medium",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "communication",
+        "cloud",
+        "account",
+        "phishing",
+        "social-engineering",
+        "messaging-security"
+      ],
+      "threats": [
+        "Phishing",
+        "Social Engineering",
+        "Data Exposure"
+      ],
+      "audit_steps": [
+        "Check verification features."
+      ],
+      "fix_steps": [
+        "Use contact verification."
+      ],
+      "family": "messaging-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "COM-11",
+      "title": "Enable disappearing messages where appropriate",
+      "domain": "communication",
+      "platform_environment": "mobile",
+      "control_type": "corrective",
+      "control_level": "technical",
+      "priority": "medium",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 12,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "communication",
+        "mobile",
+        "data",
+        "phishing",
+        "social-engineering",
+        "messaging-security"
+      ],
+      "threats": [
+        "Phishing",
+        "Social Engineering",
+        "Data Exposure"
+      ],
+      "audit_steps": [
+        "Check app settings."
+      ],
+      "fix_steps": [
+        "Enable ephemeral messages."
+      ],
+      "family": "messaging-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "COM-12",
+      "title": "Check links and attachments",
+      "domain": "communication",
+      "platform_environment": "cloud",
+      "control_type": "preventive",
+      "control_level": "behavioral",
+      "priority": "critical",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 64,
+      "user_status": "not_assessed",
+      "quick_win": true,
+      "tags": [
+        "communication",
+        "cloud",
+        "data",
+        "phishing",
+        "social-engineering",
+        "messaging-security"
+      ],
+      "threats": [
+        "Phishing",
+        "Social Engineering",
+        "Data Exposure"
+      ],
+      "audit_steps": [
+        "Review message sources."
+      ],
+      "fix_steps": [
+        "Avoid unknown links."
+      ],
+      "family": "messaging-security",
+      "parent": "HUM-01",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "COM-13",
+      "title": "Limit personal sharing",
+      "domain": "communication",
+      "platform_environment": "cloud",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "medium",
+      "complexity": "medium",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "communication",
+        "cloud",
+        "privacy",
+        "tracking",
+        "social-media-privacy"
+      ],
+      "threats": [
+        "Privacy Leakage",
+        "Tracking",
+        "Surveillance"
+      ],
+      "audit_steps": [
+        "Review profile data."
+      ],
+      "fix_steps": [
+        "Remove sensitive info."
+      ],
+      "family": "social-media-privacy",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "COM-14",
+      "title": "Review privacy settings",
+      "domain": "communication",
+      "platform_environment": "cloud",
+      "control_type": "corrective",
+      "control_level": "strategic",
+      "priority": "high",
+      "effort": "medium",
+      "complexity": "low",
+      "risk_score": 24,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "communication",
+        "cloud",
+        "privacy",
+        "tracking",
+        "communication-security"
+      ],
+      "threats": [
+        "Privacy Leakage",
+        "Tracking",
+        "Surveillance"
+      ],
+      "audit_steps": [
+        "Audit privacy settings."
+      ],
+      "fix_steps": [
+        "Adjust to minimal exposure."
+      ],
+      "family": "communication-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "COM-15",
+      "title": "Avoid third-party integrations",
+      "domain": "communication",
+      "platform_environment": "cloud",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "medium",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 16,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "communication",
+        "cloud",
+        "account",
+        "access",
+        "data-exposure",
+        "communication-security"
+      ],
+      "threats": [
+        "Unauthorized Access",
+        "Data Exposure",
+        "Misconfiguration"
+      ],
+      "audit_steps": [
+        "Review connected apps."
+      ],
+      "fix_steps": [
+        "Revoke unused apps."
+      ],
+      "family": "communication-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "COM-16",
+      "title": "Avoid live location posts",
+      "domain": "communication",
+      "platform_environment": "mobile",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 24,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "communication",
+        "mobile",
+        "privacy",
+        "tracking",
+        "social-media-privacy"
+      ],
+      "threats": [
+        "Privacy Leakage",
+        "Tracking",
+        "Surveillance"
+      ],
+      "audit_steps": [
+        "Review posts."
+      ],
+      "fix_steps": [
+        "Delay location sharing."
+      ],
+      "family": "social-media-privacy",
+      "parent": "COM-13",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "NET-01",
+      "title": "Avoid public Wi-Fi",
+      "domain": "network",
+      "platform_environment": "network",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "critical",
+      "effort": "medium",
+      "complexity": "medium",
+      "risk_score": 48,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "network",
+        "wifi",
+        "vpn",
+        "communication",
+        "network-intrusion"
+      ],
+      "threats": [
+        "Network Intrusion",
+        "Traffic Interception",
+        "Unauthorized Access"
+      ],
+      "audit_steps": [
+        "Review network usage history."
+      ],
+      "fix_steps": [
+        "Use trusted networks or enable VPN."
+      ],
+      "family": "network-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "NET-02",
+      "title": "Secure home Wi-Fi with strong password (WPA2/WPA3)",
+      "domain": "network",
+      "platform_environment": "network",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "critical",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 48,
+      "user_status": "not_assessed",
+      "quick_win": true,
+      "tags": [
+        "network",
+        "authentication",
+        "wifi",
+        "credentials",
+        "account",
+        "critical"
+      ],
+      "threats": [
+        "Credential Theft",
+        "Account Takeover",
+        "Phishing"
+      ],
+      "audit_steps": [
+        "Check router security settings."
+      ],
+      "fix_steps": [
+        "Set strong password and encryption."
+      ],
+      "family": "authentication",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "NET-03",
+      "title": "Change default router credentials",
+      "domain": "network",
+      "platform_environment": "network",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "critical",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 64,
+      "user_status": "not_assessed",
+      "quick_win": true,
+      "tags": [
+        "network",
+        "router",
+        "account",
+        "credentials",
+        "authentication"
+      ],
+      "threats": [
+        "Credential Theft",
+        "Account Takeover",
+        "Phishing"
+      ],
+      "audit_steps": [
+        "Attempt login with default credentials."
+      ],
+      "fix_steps": [
+        "Set strong unique admin password."
+      ],
+      "family": "authentication",
+      "parent": "NET-02",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "NET-04",
+      "title": "Update router firmware",
+      "domain": "network",
+      "platform_environment": "network",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "medium",
+      "complexity": "medium",
+      "risk_score": 27,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "network",
+        "router",
+        "patching",
+        "software",
+        "malware",
+        "exploitation"
+      ],
+      "threats": [
+        "Malware",
+        "Remote Exploitation",
+        "Privilege Escalation"
+      ],
+      "audit_steps": [
+        "Check firmware version."
+      ],
+      "fix_steps": [
+        "Update via router admin panel."
+      ],
+      "family": "patch-management",
+      "parent": "DEV-14",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "NET-05",
+      "title": "Disable WPS",
+      "domain": "network",
+      "platform_environment": "network",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "network",
+        "network-intrusion",
+        "network-security",
+        "high"
+      ],
+      "threats": [
+        "Network Intrusion",
+        "Traffic Interception",
+        "Unauthorized Access"
+      ],
+      "audit_steps": [
+        "Check router settings."
+      ],
+      "fix_steps": [
+        "Disable WPS feature."
+      ],
+      "family": "network-security",
+      "parent": "NET-02",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "NET-06",
+      "title": "Disable UPnP",
+      "domain": "network",
+      "platform_environment": "network",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "medium",
+      "risk_score": 24,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "network",
+        "network-intrusion",
+        "network-security",
+        "high"
+      ],
+      "threats": [
+        "Network Intrusion",
+        "Traffic Interception",
+        "Unauthorized Access"
+      ],
+      "audit_steps": [
+        "Review router services."
+      ],
+      "fix_steps": [
+        "Disable UPnP."
+      ],
+      "family": "network-security",
+      "parent": "NET-02",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "NET-07",
+      "title": "Use a guest network for visitors",
+      "domain": "network",
+      "platform_environment": "network",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "medium",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 12,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "network",
+        "network-intrusion",
+        "network-security",
+        "medium"
+      ],
+      "threats": [
+        "Network Intrusion",
+        "Traffic Interception",
+        "Unauthorized Access"
+      ],
+      "audit_steps": [
+        "Check network segmentation."
+      ],
+      "fix_steps": [
+        "Enable guest SSID."
+      ],
+      "family": "network-security",
+      "parent": "NET-02",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "NET-08",
+      "title": "Use secure DNS (DoH/DoT)",
+      "domain": "network",
+      "platform_environment": "network",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "medium",
+      "complexity": "medium",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "network",
+        "network-intrusion",
+        "network-security",
+        "high"
+      ],
+      "threats": [
+        "Network Intrusion",
+        "Traffic Interception",
+        "Unauthorized Access"
+      ],
+      "audit_steps": [
+        "Check DNS configuration."
+      ],
+      "fix_steps": [
+        "Configure secure DNS provider."
+      ],
+      "family": "network-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "NET-09",
+      "title": "Use a reputable VPN service",
+      "domain": "network",
+      "platform_environment": "network",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "medium",
+      "complexity": "medium",
+      "risk_score": 27,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "network",
+        "vpn",
+        "communication",
+        "network-intrusion",
+        "network-security"
+      ],
+      "threats": [
+        "Network Intrusion",
+        "Traffic Interception",
+        "Unauthorized Access"
+      ],
+      "audit_steps": [
+        "Check VPN usage."
+      ],
+      "fix_steps": [
+        "Install and use trusted VPN."
+      ],
+      "family": "network-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "NET-10",
+      "title": "Avoid ISP-provided routers when possible",
+      "domain": "network",
+      "platform_environment": "network",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "medium",
+      "effort": "medium",
+      "complexity": "medium",
+      "risk_score": 12,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "network",
+        "router",
+        "network-intrusion",
+        "network-security",
+        "advanced"
+      ],
+      "threats": [
+        "Network Intrusion",
+        "Traffic Interception",
+        "Unauthorized Access"
+      ],
+      "audit_steps": [
+        "Check router model."
+      ],
+      "fix_steps": [
+        "Replace with secure router."
+      ],
+      "family": "network-security",
+      "parent": "NET-02",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "DAT-01",
+      "title": "Enable fraud alerts",
+      "domain": "data",
+      "platform_environment": "cloud",
+      "control_type": "detective",
+      "control_level": "strategic",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "data",
+        "cloud",
+        "financial",
+        "data-loss",
+        "ransomware",
+        "financial-security"
+      ],
+      "threats": [
+        "Data Loss",
+        "Ransomware",
+        "Financial Fraud"
+      ],
+      "audit_steps": [
+        "Check monitoring services."
+      ],
+      "fix_steps": [
+        "Enable alerts with credit bureaus."
+      ],
+      "family": "financial-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "DAT-02",
+      "title": "Apply credit freeze",
+      "domain": "data",
+      "platform_environment": "cloud",
+      "control_type": "preventive",
+      "control_level": "strategic",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "data",
+        "cloud",
+        "financial",
+        "data-loss",
+        "ransomware",
+        "financial-security"
+      ],
+      "threats": [
+        "Data Loss",
+        "Ransomware",
+        "Financial Fraud"
+      ],
+      "audit_steps": [
+        "Check credit status."
+      ],
+      "fix_steps": [
+        "Freeze credit accounts."
+      ],
+      "family": "financial-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "DAT-03",
+      "title": "Use virtual cards",
+      "domain": "data",
+      "platform_environment": "cloud",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "medium",
+      "effort": "low",
+      "complexity": "medium",
+      "risk_score": 24,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "data",
+        "cloud",
+        "financial",
+        "data-loss",
+        "ransomware",
+        "financial-security"
+      ],
+      "threats": [
+        "Data Loss",
+        "Ransomware",
+        "Financial Fraud"
+      ],
+      "audit_steps": [
+        "Review payment methods."
+      ],
+      "fix_steps": [
+        "Use virtual card providers."
+      ],
+      "family": "financial-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "DAT-04",
+      "title": "Never share OTP codes",
+      "domain": "data",
+      "platform_environment": "cloud",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "critical",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 64,
+      "user_status": "not_assessed",
+      "quick_win": true,
+      "tags": [
+        "data",
+        "cloud",
+        "account",
+        "data-loss",
+        "ransomware",
+        "multi-factor-authentication"
+      ],
+      "threats": [
+        "Data Loss",
+        "Ransomware",
+        "Financial Fraud"
+      ],
+      "audit_steps": [
+        "Review user behavior."
+      ],
+      "fix_steps": [
+        "Never share OTPs."
+      ],
+      "family": "multi-factor-authentication",
+      "parent": "IAM-05",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "DAT-06",
+      "title": "Limit stored personal data",
+      "domain": "data",
+      "platform_environment": "cloud",
+      "control_type": "corrective",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "medium",
+      "complexity": "low",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "data",
+        "cloud",
+        "access",
+        "data-exposure",
+        "data-financial",
+        "high"
+      ],
+      "threats": [
+        "Unauthorized Access",
+        "Data Exposure",
+        "Misconfiguration"
+      ],
+      "audit_steps": [
+        "Audit stored data."
+      ],
+      "fix_steps": [
+        "Delete unnecessary data."
+      ],
+      "family": "data-financial",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "DAT-07",
+      "title": "Encrypt sensitive files",
+      "domain": "data",
+      "platform_environment": "desktop",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "medium",
+      "complexity": "medium",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "data",
+        "desktop",
+        "encryption",
+        "data-loss",
+        "ransomware",
+        "data-encryption"
+      ],
+      "threats": [
+        "Data Loss",
+        "Ransomware",
+        "Financial Fraud"
+      ],
+      "audit_steps": [
+        "Check file encryption."
+      ],
+      "fix_steps": [
+        "Encrypt sensitive files."
+      ],
+      "family": "data-encryption",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "HUM-01",
+      "title": "Watch for phishing",
+      "domain": "human",
+      "platform_environment": "cloud",
+      "control_type": "preventive",
+      "control_level": "behavioral",
+      "priority": "critical",
+      "effort": "medium",
+      "complexity": "low",
+      "risk_score": 64,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "awareness",
+        "cloud",
+        "phishing",
+        "credentials",
+        "social-engineering",
+        "phishing-defense"
+      ],
+      "threats": [
+        "Phishing",
+        "Social Engineering",
+        "Data Exposure"
+      ],
+      "audit_steps": [
+        "Test with phishing simulations."
+      ],
+      "fix_steps": [
+        "Train users to verify links."
+      ],
+      "family": "phishing-defense",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "HUM-02",
+      "title": "Verify the sender",
+      "domain": "human",
+      "platform_environment": "cloud",
+      "control_type": "preventive",
+      "control_level": "behavioral",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "medium",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "awareness",
+        "cloud",
+        "account",
+        "social-engineering",
+        "phishing",
+        "phishing-defense"
+      ],
+      "threats": [
+        "Social Engineering",
+        "Phishing",
+        "Identity Theft"
+      ],
+      "audit_steps": [
+        "Check sender authenticity."
+      ],
+      "fix_steps": [
+        "Contact via trusted channel."
+      ],
+      "family": "phishing-defense",
+      "parent": "HUM-01",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "HUM-03",
+      "title": "Pause on urgent requests",
+      "domain": "human",
+      "platform_environment": "cloud",
+      "control_type": "preventive",
+      "control_level": "behavioral",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "awareness",
+        "cloud",
+        "account",
+        "social-engineering",
+        "phishing",
+        "phishing-defense"
+      ],
+      "threats": [
+        "Social Engineering",
+        "Phishing",
+        "Identity Theft"
+      ],
+      "audit_steps": [
+        "Review suspicious messages."
+      ],
+      "fix_steps": [
+        "Pause and verify."
+      ],
+      "family": "phishing-defense",
+      "parent": "HUM-01",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "HUM-04",
+      "title": "Avoid oversharing personal information",
+      "domain": "human",
+      "platform_environment": "cloud",
+      "control_type": "preventive",
+      "control_level": "behavioral",
+      "priority": "high",
+      "effort": "medium",
+      "complexity": "medium",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "awareness",
+        "cloud",
+        "privacy",
+        "social-engineering",
+        "phishing",
+        "social-media-privacy"
+      ],
+      "threats": [
+        "Social Engineering",
+        "Phishing",
+        "Identity Theft"
+      ],
+      "audit_steps": [
+        "Audit shared info."
+      ],
+      "fix_steps": [
+        "Limit exposure."
+      ],
+      "family": "social-media-privacy",
+      "parent": "COM-13",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "HUM-05",
+      "title": "Use trusted software sources",
+      "domain": "human",
+      "platform_environment": "desktop",
+      "control_type": "preventive",
+      "control_level": "behavioral",
+      "priority": "critical",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 48,
+      "user_status": "not_assessed",
+      "quick_win": true,
+      "tags": [
+        "awareness",
+        "desktop",
+        "software",
+        "social-engineering",
+        "phishing",
+        "software-installation"
+      ],
+      "threats": [
+        "Social Engineering",
+        "Phishing",
+        "Identity Theft"
+      ],
+      "audit_steps": [
+        "Review software sources."
+      ],
+      "fix_steps": [
+        "Use official sources."
+      ],
+      "family": "software-installation",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "HUM-07",
+      "title": "Opt out of data sharing where possible",
+      "domain": "human",
+      "platform_environment": "cloud",
+      "control_type": "preventive",
+      "control_level": "behavioral",
+      "priority": "medium",
+      "effort": "medium",
+      "complexity": "medium",
+      "risk_score": 12,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "awareness",
+        "cloud",
+        "privacy",
+        "social-engineering",
+        "phishing",
+        "privacy-protection"
+      ],
+      "threats": [
+        "Social Engineering",
+        "Phishing",
+        "Identity Theft"
+      ],
+      "audit_steps": [
+        "Review settings."
+      ],
+      "fix_steps": [
+        "Disable sharing."
+      ],
+      "family": "privacy-protection",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "HUM-08",
+      "title": "Remove public data listings",
+      "domain": "human",
+      "platform_environment": "cloud",
+      "control_type": "corrective",
+      "control_level": "behavioral",
+      "priority": "medium",
+      "effort": "high",
+      "complexity": "medium",
+      "risk_score": 12,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "awareness",
+        "cloud",
+        "privacy",
+        "social-engineering",
+        "phishing",
+        "privacy-protection"
+      ],
+      "threats": [
+        "Social Engineering",
+        "Phishing",
+        "Identity Theft"
+      ],
+      "audit_steps": [
+        "Search public listings."
+      ],
+      "fix_steps": [
+        "Request removal."
+      ],
+      "family": "privacy-protection",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "PHY-01",
+      "title": "Keep devices with you",
+      "domain": "physical",
+      "platform_environment": "physical",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "critical",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "physical",
+        "device",
+        "device-theft",
+        "access",
+        "physical-security",
+        "general"
+      ],
+      "threats": [
+        "Device Theft",
+        "Unauthorized Access",
+        "Data Leakage"
+      ],
+      "audit_steps": [
+        "Observe behavior."
+      ],
+      "fix_steps": [
+        "Keep device secured."
+      ],
+      "family": "physical-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "PHY-02",
+      "title": "Use a privacy screen",
+      "domain": "physical",
+      "platform_environment": "physical",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "medium",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 12,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "physical",
+        "data",
+        "device-theft",
+        "access",
+        "physical-security",
+        "general"
+      ],
+      "threats": [
+        "Device Theft",
+        "Unauthorized Access",
+        "Data Leakage"
+      ],
+      "audit_steps": [
+        "Check device accessories."
+      ],
+      "fix_steps": [
+        "Install privacy filter."
+      ],
+      "family": "physical-security",
+      "parent": "PHY-01",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "PHY-04",
+      "title": "Check ATMs for skimmers",
+      "domain": "physical",
+      "platform_environment": "physical",
+      "control_type": "detective",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 24,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "physical",
+        "financial",
+        "device-theft",
+        "access",
+        "physical-security",
+        "general"
+      ],
+      "threats": [
+        "Device Theft",
+        "Unauthorized Access",
+        "Data Leakage"
+      ],
+      "audit_steps": [
+        "Inspect devices."
+      ],
+      "fix_steps": [
+        "Avoid suspicious machines."
+      ],
+      "family": "physical-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "PHY-05",
+      "title": "Shred sensitive papers",
+      "domain": "physical",
+      "platform_environment": "physical",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 24,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "physical",
+        "data",
+        "device-theft",
+        "access",
+        "physical-security",
+        "general"
+      ],
+      "threats": [
+        "Device Theft",
+        "Unauthorized Access",
+        "Data Leakage"
+      ],
+      "audit_steps": [
+        "Review disposal practices."
+      ],
+      "fix_steps": [
+        "Use shredder."
+      ],
+      "family": "physical-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "PHY-06",
+      "title": "Stay alert in public environments",
+      "domain": "physical",
+      "platform_environment": "physical",
+      "control_type": "preventive",
+      "control_level": "behavioral",
+      "priority": "medium",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 12,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "physical",
+        "device",
+        "device-theft",
+        "access",
+        "physical-security",
+        "medium"
+      ],
+      "threats": [
+        "Device Theft",
+        "Unauthorized Access",
+        "Data Leakage"
+      ],
+      "audit_steps": [
+        "Observe surroundings."
+      ],
+      "fix_steps": [
+        "Maintain vigilance."
+      ],
+      "family": "physical-security",
+      "parent": "PHY-01",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "MOB-01",
+      "title": "Update device firmware",
+      "domain": "devices",
+      "platform_environment": "mobile",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "critical",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 48,
+      "user_status": "not_assessed",
+      "quick_win": true,
+      "tags": [
+        "mobile",
+        "patching",
+        "software",
+        "malware",
+        "exploitation",
+        "patch-management"
+      ],
+      "threats": [
+        "Malware",
+        "Remote Exploitation",
+        "Privilege Escalation"
+      ],
+      "audit_steps": [
+        "Check Android security patch level."
+      ],
+      "fix_steps": [
+        "Apply latest system updates."
+      ],
+      "family": "patch-management",
+      "parent": "DEV-14",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "MOB-03",
+      "title": "Disable visible unlock pattern",
+      "domain": "devices",
+      "platform_environment": "mobile",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 24,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "mobile",
+        "credentials",
+        "access",
+        "data-exposure",
+        "device-locking",
+        "high"
+      ],
+      "threats": [
+        "Unauthorized Access",
+        "Data Exposure",
+        "Misconfiguration"
+      ],
+      "audit_steps": [
+        "Check pattern visibility setting."
+      ],
+      "fix_steps": [
+        "Disable pattern visibility."
+      ],
+      "family": "device-locking",
+      "parent": "DEV-16",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "MOB-06",
+      "title": "Disable installation from unknown sources",
+      "domain": "devices",
+      "platform_environment": "mobile",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "critical",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "mobile",
+        "software",
+        "malware",
+        "exploitation",
+        "software-installation",
+        "critical"
+      ],
+      "threats": [
+        "Malware",
+        "Remote Exploitation",
+        "Privilege Escalation"
+      ],
+      "audit_steps": [
+        "Check install permissions."
+      ],
+      "fix_steps": [
+        "Disable unknown sources."
+      ],
+      "family": "software-installation",
+      "parent": "HUM-05",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "MOB-07",
+      "title": "Do not root device",
+      "domain": "devices",
+      "platform_environment": "mobile",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "critical",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 24,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "mobile",
+        "software",
+        "malware",
+        "exploitation",
+        "device-security",
+        "critical"
+      ],
+      "threats": [
+        "Malware",
+        "Remote Exploitation",
+        "Privilege Escalation"
+      ],
+      "audit_steps": [
+        "Check root status."
+      ],
+      "fix_steps": [
+        "Use stock OS."
+      ],
+      "family": "device-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "MOB-08",
+      "title": "Disable developer options",
+      "domain": "devices",
+      "platform_environment": "mobile",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 18,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "mobile",
+        "software",
+        "access",
+        "data-exposure",
+        "device-security",
+        "high"
+      ],
+      "threats": [
+        "Unauthorized Access",
+        "Data Exposure",
+        "Misconfiguration"
+      ],
+      "audit_steps": [
+        "Check developer options."
+      ],
+      "fix_steps": [
+        "Disable menu."
+      ],
+      "family": "device-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "MOB-09",
+      "title": "Disable Smart Lock",
+      "domain": "devices",
+      "platform_environment": "mobile",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 24,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "mobile",
+        "account",
+        "access",
+        "data-exposure",
+        "device-locking",
+        "high"
+      ],
+      "threats": [
+        "Unauthorized Access",
+        "Data Exposure",
+        "Misconfiguration"
+      ],
+      "audit_steps": [
+        "Check Smart Lock settings."
+      ],
+      "fix_steps": [
+        "Disable feature."
+      ],
+      "family": "device-locking",
+      "parent": "DEV-16",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "MOB-10",
+      "title": "Enable Find My Device",
+      "domain": "devices",
+      "platform_environment": "mobile",
+      "control_type": "responsive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 27,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "mobile",
+        "device",
+        "access",
+        "data-exposure",
+        "device-security",
+        "high"
+      ],
+      "threats": [
+        "Unauthorized Access",
+        "Data Exposure",
+        "Misconfiguration"
+      ],
+      "audit_steps": [
+        "Check Find My Device status."
+      ],
+      "fix_steps": [
+        "Enable feature."
+      ],
+      "family": "device-security",
+      "parent": "DEV-08",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "MOB-11",
+      "title": "Enable remote lock and wipe",
+      "domain": "devices",
+      "platform_environment": "mobile",
+      "control_type": "responsive",
+      "control_level": "technical",
+      "priority": "critical",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 48,
+      "user_status": "not_assessed",
+      "quick_win": true,
+      "tags": [
+        "mobile",
+        "data",
+        "access",
+        "data-exposure",
+        "device-security",
+        "critical"
+      ],
+      "threats": [
+        "Unauthorized Access",
+        "Data Exposure",
+        "Misconfiguration"
+      ],
+      "audit_steps": [
+        "Test remote capabilities."
+      ],
+      "fix_steps": [
+        "Enable feature."
+      ],
+      "family": "device-security",
+      "parent": "DEV-08",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "MOB-12",
+      "title": "Enable security threat scanning (Play Protect)",
+      "domain": "devices",
+      "platform_environment": "mobile",
+      "control_type": "detective",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 27,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "mobile",
+        "software",
+        "access",
+        "data-exposure",
+        "malware-protection",
+        "high"
+      ],
+      "threats": [
+        "Unauthorized Access",
+        "Data Exposure",
+        "Misconfiguration"
+      ],
+      "audit_steps": [
+        "Check Play Protect status."
+      ],
+      "fix_steps": [
+        "Enable scanning."
+      ],
+      "family": "malware-protection",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "MOB-13",
+      "title": "Enable harmful app detection improvement",
+      "domain": "devices",
+      "platform_environment": "mobile",
+      "control_type": "detective",
+      "control_level": "technical",
+      "priority": "medium",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 12,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "mobile",
+        "software",
+        "access",
+        "data-exposure",
+        "malware-protection",
+        "medium"
+      ],
+      "threats": [
+        "Unauthorized Access",
+        "Data Exposure",
+        "Misconfiguration"
+      ],
+      "audit_steps": [
+        "Check setting."
+      ],
+      "fix_steps": [
+        "Enable feature."
+      ],
+      "family": "malware-protection",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "MOB-15",
+      "title": "Disable Wi-Fi assistant",
+      "domain": "devices",
+      "platform_environment": "mobile",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "medium",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 12,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "mobile",
+        "wifi",
+        "network",
+        "network-intrusion",
+        "network-security"
+      ],
+      "threats": [
+        "Network Intrusion",
+        "Traffic Interception",
+        "Unauthorized Access"
+      ],
+      "audit_steps": [
+        "Check Wi-Fi assistant."
+      ],
+      "fix_steps": [
+        "Disable feature."
+      ],
+      "family": "network-security",
+      "parent": "DEV-02",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "MOB-16",
+      "title": "Disable adding users from lock screen",
+      "domain": "devices",
+      "platform_environment": "mobile",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 24,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "mobile",
+        "physical",
+        "account",
+        "access",
+        "data-exposure",
+        "device-security"
+      ],
+      "threats": [
+        "Unauthorized Access",
+        "Data Exposure",
+        "Misconfiguration"
+      ],
+      "audit_steps": [
+        "Check multi-user settings."
+      ],
+      "fix_steps": [
+        "Disable feature."
+      ],
+      "family": "device-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "MOB-17",
+      "title": "Remove guest profiles",
+      "domain": "devices",
+      "platform_environment": "mobile",
+      "control_type": "corrective",
+      "control_level": "technical",
+      "priority": "medium",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 12,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "mobile",
+        "data",
+        "access",
+        "data-exposure",
+        "device-security",
+        "medium"
+      ],
+      "threats": [
+        "Unauthorized Access",
+        "Data Exposure",
+        "Misconfiguration"
+      ],
+      "audit_steps": [
+        "Check user profiles."
+      ],
+      "fix_steps": [
+        "Delete guest accounts."
+      ],
+      "family": "device-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "MOB-19",
+      "title": "Disable Bluetooth when not in use",
+      "domain": "devices",
+      "platform_environment": "mobile",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "medium",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 12,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "mobile",
+        "network",
+        "access",
+        "data-exposure",
+        "device-security",
+        "medium"
+      ],
+      "threats": [
+        "Unauthorized Access",
+        "Data Exposure",
+        "Misconfiguration"
+      ],
+      "audit_steps": [
+        "Check Bluetooth status."
+      ],
+      "fix_steps": [
+        "Turn off when unused."
+      ],
+      "family": "device-security",
+      "parent": "DEV-02",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "PRIV-01",
+      "title": "Disable lock screen notifications",
+      "domain": "devices",
+      "platform_environment": "mobile",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 24,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "security",
+        "mobile",
+        "physical",
+        "privacy",
+        "tracking",
+        "malvertising"
+      ],
+      "threats": [
+        "Tracking",
+        "Malvertising",
+        "Session Hijacking"
+      ],
+      "audit_steps": [
+        "Check notification settings."
+      ],
+      "fix_steps": [
+        "Disable lock screen content."
+      ],
+      "family": "browser-security",
+      "parent": "DEV-16",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "PRIV-02",
+      "title": "Disable Google Drive backups (if privacy-sensitive)",
+      "domain": "devices",
+      "platform_environment": "mobile",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "medium",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 12,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "security",
+        "mobile",
+        "backup",
+        "data",
+        "data-loss",
+        "ransomware"
+      ],
+      "threats": [
+        "Data Loss",
+        "Ransomware",
+        "Financial Fraud"
+      ],
+      "audit_steps": [
+        "Check backup settings."
+      ],
+      "fix_steps": [
+        "Disable cloud backup."
+      ],
+      "family": "data-backup",
+      "parent": "DAT-05",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "MBR-02",
+      "title": "Enable Safe Browsing",
+      "domain": "apps",
+      "platform_environment": "mobile",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "critical",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 48,
+      "user_status": "not_assessed",
+      "quick_win": true,
+      "tags": [
+        "mobile-browser",
+        "mobile",
+        "communication",
+        "malware",
+        "exploitation",
+        "browser-security"
+      ],
+      "threats": [
+        "Malware",
+        "Remote Exploitation",
+        "Privilege Escalation"
+      ],
+      "audit_steps": [
+        "Check Safe Browsing."
+      ],
+      "fix_steps": [
+        "Enable feature."
+      ],
+      "family": "browser-security",
+      "parent": "APP-06",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "MBR-03",
+      "title": "Disable search suggestions",
+      "domain": "apps",
+      "platform_environment": "mobile",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "medium",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 12,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "mobile-browser",
+        "mobile",
+        "privacy",
+        "tracking",
+        "malvertising",
+        "browser-security"
+      ],
+      "threats": [
+        "Tracking",
+        "Malvertising",
+        "Session Hijacking"
+      ],
+      "audit_steps": [
+        "Check browser settings."
+      ],
+      "fix_steps": [
+        "Disable suggestions."
+      ],
+      "family": "browser-security",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "MBR-04",
+      "title": "Enable Do Not Track",
+      "domain": "apps",
+      "platform_environment": "mobile",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "low",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 3,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "mobile-browser",
+        "mobile",
+        "privacy",
+        "tracking",
+        "browser-security"
+      ],
+      "threats": [
+        "Privacy Leakage",
+        "Tracking",
+        "Surveillance"
+      ],
+      "audit_steps": [
+        "Check setting."
+      ],
+      "fix_steps": [
+        "Enable DNT."
+      ],
+      "family": "browser-security",
+      "parent": "APP-06",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "MBR-05",
+      "title": "Restrict microphone access (ask first)",
+      "domain": "apps",
+      "platform_environment": "mobile",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "mobile-browser",
+        "mobile",
+        "privacy",
+        "tracking",
+        "permission-management"
+      ],
+      "threats": [
+        "Privacy Leakage",
+        "Tracking",
+        "Surveillance"
+      ],
+      "audit_steps": [
+        "Check permissions."
+      ],
+      "fix_steps": [
+        "Set to ask first."
+      ],
+      "family": "permission-management",
+      "parent": "APP-14",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "MBR-06",
+      "title": "Restrict location access (ask first)",
+      "domain": "apps",
+      "platform_environment": "mobile",
+      "control_type": "preventive",
+      "control_level": "technical",
+      "priority": "high",
+      "effort": "low",
+      "complexity": "low",
+      "risk_score": 36,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "mobile-browser",
+        "mobile",
+        "privacy",
+        "tracking",
+        "permission-management"
+      ],
+      "threats": [
+        "Privacy Leakage",
+        "Tracking",
+        "Surveillance"
+      ],
+      "audit_steps": [
+        "Check permissions."
+      ],
+      "fix_steps": [
+        "Set to ask first."
+      ],
+      "family": "permission-management",
+      "parent": "APP-14",
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    },
+    {
+      "id": "IR-01",
+      "title": "Define recovery steps",
+      "domain": "incident_response",
+      "platform_environment": "cloud",
+      "control_type": "responsive",
+      "control_level": "strategic",
+      "priority": "critical",
+      "effort": "medium",
+      "complexity": "medium",
+      "risk_score": 64,
+      "user_status": "not_assessed",
+      "quick_win": false,
+      "tags": [
+        "incident-response",
+        "cloud",
+        "recovery",
+        "account",
+        "incident"
+      ],
+      "threats": [
+        "Ongoing Breach",
+        "Account Takeover",
+        "Data Exposure"
+      ],
+      "audit_steps": [
+        "Review whether recovery steps exist for critical accounts."
+      ],
+      "fix_steps": [
+        "Document recovery steps including password reset MFA reset session revocation and suppo."
+      ],
+      "family": "incident-response",
+      "parent": null,
+      "duplicate_candidate": false,
+      "duplicate_group": null,
+      "is_grouped": false
+    }
+  ],
+  "summary": {
+    "total_controls": 144,
+    "grouped_controls": 24,
+    "standalone_controls": 120
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": "1.0.0",
+  "score_formula": {
+    "risk_score": "impact_score * likelihood_score * asset_value",
+    "priority_score": "risk_score * (1 - status_value)",
+    "recommendation_score": "(risk_score * priority_weight) / effort_weight"
+  },
+  "priority_weights": {
+    "critical": 1.0,
+    "high": 0.8,
+    "medium": 0.5,
+    "low": 0.3
+  },
+  "effort_weights": {
+    "low": 1.0,
+    "medium": 0.8,
+    "high": 0.6
+  },
+  "status_values": {
+    "compliant": 1.0,
+    "partial": 0.5,
+    "non-compliant": 0.0,
+    "not_assessed": 0.0
+  },
+  "security_score": {
+    "recommended_user_status_field": "user_status",
+    "max_control_score_field": "risk_score",
+    "status_multiplier_source": "status_values",
+    "suggested_formula": "sum(risk_score * status_values[user_status]) / sum(risk_score) * 100"
+  },
+  "filter_fields": [
+    "domain",
+    "platform_environment",
+    "priority",
+    "control_type",
+    "quick_win",
+    "risk_score",
+    "family",
+    "tags"
+  ]
+}
